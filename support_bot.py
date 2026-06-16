@@ -12,8 +12,9 @@ from telegram.ext import (
 logging.basicConfig(level=logging.WARNING)
 
 # ── Config ────────────────────────────────────────────────────────
-BOT_TOKEN  = "8853225963:AAEFFaMxPtwFqzSrFyPKSCUAaaRxn23gbV0"
-ADMIN_ID   = 1053275343
+import os
+BOT_TOKEN  = os.environ.get("BOT_TOKEN", "8853225963:AAEFFaMxPtwFqzSrFyPKSCUAaaRxn23gbV0")
+ADMIN_ID   = int(os.environ.get("ADMIN_ID", "1053275343"))
 WEBSITE    = "https://sergiogarsan2004-cpu.github.io/signalreplicator/"
 CHECKOUT   = "https://signalreplicator.lemonsqueezy.com"
 
